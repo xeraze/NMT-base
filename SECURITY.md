@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-A structured question bank for Ukrainian NMT preparation - data files only, no executable code.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
